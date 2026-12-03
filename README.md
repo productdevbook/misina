@@ -12,6 +12,8 @@
   <a href="https://npmjs.com/package/misina"><img src="https://img.shields.io/npm/dm/misina?style=flat&colorA=18181B&colorB=06b6d4" alt="npm downloads"></a>
   <a href="https://bundlephobia.com/result?p=misina"><img src="https://img.shields.io/bundlephobia/minzip/misina?style=flat&colorA=18181B&colorB=06b6d4" alt="bundle size"></a>
   <a href="https://github.com/productdevbook/misina/blob/main/LICENSE"><img src="https://img.shields.io/github/license/productdevbook/misina?style=flat&colorA=18181B&colorB=06b6d4" alt="license"></a>
+  <br><br>
+  <a href="https://namespace.so/github-actions/?utm_source=oss&utm_campaign=productdevbook_misina"><img alt="CI powered by Namespace" src="https://namespace.so/oss/badge.svg" height="28" /></a>
 </p>
 
 ---
@@ -2009,5 +2011,3 @@ regression tests, zero deps.
 ## License
 
 MIT © [productdevbook](https://github.com/productdevbook)
-
-<a href="https://namespace.so/github-actions/?utm_source=oss&utm_campaign=productdevbook_misina"><img alt="CI powered by Namespace" src="https://namespace.so/oss/badge.svg" height="28" /></a>
